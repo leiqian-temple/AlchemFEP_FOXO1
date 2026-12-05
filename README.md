@@ -13,4 +13,4 @@
 
 ## Please cite:
 ### Oncogenic mutations in the DNA-binding domain of FOXO1 that disrupt folding: quantitative insights from experiments and molecular simulations. 
-### Dylan Novack *, Lei Qian *, Gwyneth Acker, Vincent A Voelz, Richard H G Baxter*
+### DOI: 10.1021/acs.biochem.2c00224
